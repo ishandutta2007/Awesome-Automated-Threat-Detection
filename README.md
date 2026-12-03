@@ -32,6 +32,7 @@ Whether you are building a self-hosted **SIEM / XDR** stack, deploying **eBPF ke
 - [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
 - [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
 - [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 - [🤝 Contributing](#-contributing)
 - [📄 License](#-license)
 
@@ -109,6 +110,18 @@ The global automated threat detection, **XDR**, and **SIEM** ecosystem represent
 ## ⭐ Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Automated-Threat-Detection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Automated-Threat-Detection&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Automated Threat Detection**! 🙏
+
+If this curated list helped you discover a new XDR, SIEM, eBPF, NDR, or SOAR tool, please consider:
+- ⭐ **Starring** this repository to help others find it
+- 🍴 **Forking** and contributing your favorite threat detection tools
+- 📢 **Sharing** it with your security team, SOC, or community
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
 
 ---
 
