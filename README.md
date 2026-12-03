@@ -1,14 +1,10 @@
-# Awesome-Automated-Threat-Detection
-
 # Awesome Automated Threat Detection [![Awesome](https://awesome.re)](https://awesome.re)
 
+> A curated list of the best **open-source automated threat detection**, **XDR**, **SIEM**, **eBPF runtime security**, **NDR**, **SOAR**, and **detection-as-code** platforms—plus leading commercial **SaaS threat detection** solutions for modern Security Operations Centers (SOC).
 
+🌟 **Star this repository if you find it useful!** 🌟
 
-Top Automated Threat Detection (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source automated threat detection & XDR/SIEM software, open-source XDR & SIEM platforms (Wazuh / Security Onion / Graylog / Microsoft Sentinel alternatives), eBPF runtime container & host threat detectors (Falco / Tetragon / Tracee), Network Intrusion Detection & Behavioral NDR engines (Suricata / Zeek / Arkime / Malcolm), SOAR & automated incident response engines (TheHive / Shuffle / Velociraptor), Sigma/YARA detection-as-code rules, and commercial SaaS threat detection platforms.
+Whether you are building a self-hosted **SIEM / XDR** stack, deploying **eBPF kernel and container security** (Falco, Tetragon, Tracee), automating **incident response (SOAR)**, or writing portable **Sigma and YARA detection rules**, this directory helps security engineers, SOC analysts, and DevSecOps teams find the right tools quickly.
 
 
 
@@ -147,3 +143,13 @@ A curated list of the best open-source automated threat detection & XDR/SIEM sof
 * [Vectra AI](https://vectra.ai) - AI-driven Network Detection and Response (NDR) and hybrid attack-signal intelligence platform uncovering stealthy lateral movement and credential abuse.
 
 * [Darktrace](https://darktrace.com) - Self-learning Cyber AI platform modeling normal organizational behavior across network, cloud, email, and endpoints to detect and autonomously contain zero-day threats.
+
+---
+
+## Contributing
+
+Contributions are welcome! If you know of an open-source or commercial automated threat detection tool, SIEM, XDR, NDR, SOAR, or detection-as-code project that belongs on this list, please open a pull request or submit an issue.
+
+## License
+
+This repository is licensed under the [MIT License](LICENSE) (or check the repository's license file for details).
